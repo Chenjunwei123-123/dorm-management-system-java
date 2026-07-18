@@ -1,0 +1,14 @@
+# 演示视频 121MB，超过 GitHub 单文件 100MB 限制，不纳入版本控制
+演示视频.mp4
+
+# IntelliJ IDEA 工程配置
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# 操作系统 / 编辑器临时文件
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
